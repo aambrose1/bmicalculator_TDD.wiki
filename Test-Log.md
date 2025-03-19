@@ -1,7 +1,5 @@
 TESTS LOG: 
 
-_Normal BMI Test_
-<br>
-Red:
-![image](https://github.com/user-attachments/assets/7aaf978a-9548-4992-beb8-2578cdaf1e32)
+All functions tested pre-dev for failure *Red stage* 
 
+![image](https://github.com/user-attachments/assets/6c7e66dc-443d-43c4-a195-411ec802484f)
